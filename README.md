@@ -6,19 +6,22 @@ I build SaaS products, CRM workflows, and business automation—from the interfa
 
 [ElevenChase](https://elevenchase.com) · [ElevenOS](https://www.elevenos.ph) · [LinkedIn](https://www.linkedin.com/in/chastenramirez/) · [Email](mailto:chasten.kanashiro11@gmail.com)
 
-### 7,995+ GitHub contributions
+<a href="https://github.com/chastenr?tab=overview#year-list-container">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg">
+    <img src="assets/contributions-light.svg" alt="8,001 GitHub contributions · 21.9 per day · December 8, 2025–December 7, 2026 · includes anonymized private contributions" width="880">
+  </picture>
+</a>
 
-**Approximately 21.9 contributions per day**, averaged over the verified 12-month window.
-
-*Activity milestone verified on December 7, 2026, for December 8, 2025–December 7, 2026. Includes publicly visible, anonymized private contributions. [View the live contribution graph](https://github.com/chastenr?tab=overview#year-list-container).*
-
-## Selected product work
+## Selected work
 
 | Product | What I work on | Explore |
 | --- | --- | --- |
-| **ElevenOS** | HR, attendance, scheduling, payroll calculations, and reporting for Philippine businesses. | [Live product](https://www.elevenos.ph) · [Project overview](projects/elevenos.md) |
+| **ElevenOS** | HR and payroll platform for Philippine businesses, with web and iOS app development. | [Live product](https://www.elevenos.ph) · [Project overview](projects/elevenos.md) |
 | **ElevenChase** | Business websites, CRM workflows, lead follow-up, and automation. | [Company website](https://elevenchase.com) · [Project overview](projects/elevenchase.md) |
-| **Hunch Chat** | A messaging product with web and desktop clients, desktop packaging, update checks, and installation guidance. | [Desktop releases](https://github.com/chastenr/hunch-chat-releases) · [Project overview](projects/hunch-chat.md) |
+| **Hunch Chat** | Messaging across web, iOS, and desktop, including mobile app development and desktop releases. | [Desktop releases](https://github.com/chastenr/hunch-chat-releases) · [Project overview](projects/hunch-chat.md) |
+| **Hunch Note** | Personal notes and shared team workspaces, with rich-text editing, page organization, and collaboration. | [Open app](https://hunchme.vercel.app) · [Project overview](projects/hunch-note.md) |
+| **TLC / Northside** | Lead Developer (Contract): adaptive-learning platform development, UI/UX, AI tutor workflows, and learning journeys. | [Company website](https://northsidetutoring.com) · [Project overview](projects/tlc.md) |
 
 ## Public code samples
 
@@ -30,7 +33,7 @@ I build SaaS products, CRM workflows, and business automation—from the interfa
 | Area | Technologies |
 | --- | --- |
 | Front end | React, Next.js, TypeScript, JavaScript, Tailwind CSS |
-| Back end & data | Node.js, APIs, PostgreSQL, Supabase |
+| Back end & data | Node.js, Python, FastAPI, APIs, PostgreSQL, Supabase |
 | Delivery | Git, GitHub, Vercel, Cloudflare |
 | Mobile & desktop | React Native, Expo, Electron |
 
