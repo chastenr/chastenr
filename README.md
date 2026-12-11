@@ -1,6 +1,6 @@
 # Chasten Ramirez
 
-**Full-Stack Software Engineer · Founder & CEO, ElevenChase**
+**Full-Stack Software Engineer · Lowkey**
 
 I build SaaS products, CRM workflows, and business automation—from the interface and APIs to the database, deployment, and ongoing improvements.
 
